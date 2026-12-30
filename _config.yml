@@ -1,0 +1,14 @@
+title: 碎片
+description: 记录、展示、积累 —— 先动起来。
+theme: minima
+
+collections:
+  notes:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+      type: "notes"
+    values:
+      layout: "note"
