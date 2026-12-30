@@ -1,6 +1,9 @@
 title: 碎片
 description: 记录、展示、积累 —— 先动起来。
 theme: minima
+header_pages:
+  - index.md
+  - tags.md
 
 collections:
   notes:

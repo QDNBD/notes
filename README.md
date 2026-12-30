@@ -7,7 +7,7 @@
 
 ## 怎么写一条
 
-1. 在 `notes/` 下新建一个文件：`YYYY-MM-DD-英文短名.md`，例如 `2026-12-31-debug-thought.md`。
+1. 在 `_notes/` 下新建一个文件：`YYYY-MM-DD-英文短名.md`，例如 `2026-12-31-debug-thought.md`。
 2. 复制 `_templates/note.md` 的开头，改成这条自己的标题、日期、标签：
 
    ```markdown
@@ -40,7 +40,7 @@
 ## 私密草稿
 
 不确定要不要公开的，先写在 `D:\code\notes-drafts\drafts\` 里（私有仓库，只有自己能看到）。
-决定公开时，把内容搬进 `D:\code\notes\notes\`，补上开头的 front matter 再推送即可。
+决定公开时，把内容搬进 `D:\code\notes\_notes\`，补上开头的 front matter 再推送即可。
 
 ## 目录结构
 
@@ -51,7 +51,7 @@ notes\
   _templates\note.md   新碎片的模板
   index.md             首页（按日期倒序列出）
   tags.md              按标签浏览
-  notes\               已公开的碎片，一条一个 md 文件
+  _notes\              已公开的碎片，一条一个 md 文件（Jekyll 集合目录，开头的下划线是必需的）
 ```
 
 ## 以后想加再加
